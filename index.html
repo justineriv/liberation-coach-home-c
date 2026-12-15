@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1:1 Performance Coaching | Liberation Coach</title>
+<meta name="description" content="Work with Victor Pierantoni on the decisions, pressure and reactions you want to handle differently. Explore 1:1 coaching for founders and adult athletes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="victor.jpg" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfessionalService","@id":"https://liberation.coach/#business","name":"Liberation Coach","url":"https://liberation.coach/","email":"victor@zenstoic.com","description":"Online 1:1 performance coaching with Victor Pierantoni for founders, business owners and athletes aged 18 and older.","founder":{"@id":"https://liberation.coach/#victor"}},
+{"@type":"Person","@id":"https://liberation.coach/#victor","name":"Victor Pierantoni","jobTitle":"Coach","worksFor":{"@id":"https://liberation.coach/#business"}}]}
+</script>
+<style>
+/* DESIGN C: "The Question" | editorial, typography-led, asymmetric */
+:root{
+  --ink:#0d1a19; --ink-2:#13231f; --deep:#03524d; --teal:#0f6f69; --teal-2:#15827c;
+  --gold:#d2ab2e; --sand:#efe8dc; --sand-2:#e4dacb; --white:#fff;
+  --t-on-dark:rgba(255,255,255,.78); --t-dim:#4d5a57;
+  --serif:'Fraunces',Georgia,serif; --sans:'Schibsted Grotesk',system-ui,sans-serif;
+  --ease-out:cubic-bezier(.22,1,.36,1); --pad:72px; --gut:clamp(20px,4vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18px;line-height:1.65;color:var(--ink);background:var(--ink);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--ink);padding:10px 16px;z-index:200}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;font-style:normal}
+
+/* Buttons: one system, solid only */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 28px;font:600 16px/1 var(--sans);text-decoration:none;border-radius:2px;transition:background-color .2s var(--ease-out),color .2s var(--ease-out),transform .2s var(--ease-out)}
+.btn:hover{transform:translateY(-2px)}
+.btn .arr{transition:transform .2s var(--ease-out)}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#e2bd45}
+.btn-ink{background:var(--ink);color:var(--white)}
+.btn-ink:hover{background:#000}
+.btn-white{background:var(--white);color:var(--deep)}
+.btn-white:hover{background:var(--sand)}
+.btn-teal{background:var(--teal);color:var(--white)}
+.btn-teal:hover{background:var(--deep)}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:100;background:rgba(13,26,25,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hdr-row{max-width:1760px;margin:0 auto;padding:0 48px;height:76px;display:flex;align-items:center;gap:32px}
+.logo{font-family:var(--serif);font-size:24px;color:var(--white);text-decoration:none;white-space:nowrap}
+.logo b{color:var(--gold);font-weight:500}
+.nav{flex:1;display:flex;justify-content:space-evenly;max-width:720px;margin:0 auto}
+.nav a{color:var(--t-on-dark);text-decoration:none;font-size:15px;font-weight:500;padding:8px 2px;border-bottom:2px solid transparent;transition:color .2s var(--ease-out),border-color .2s var(--ease-out)}
+.nav a:hover{color:var(--white);border-color:var(--gold)}
+.hdr .btn{min-height:46px;padding:0 22px;font-size:15px}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.3);color:var(--white);width:46px;height:46px;border-radius:2px;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto}
+.mnav{display:none}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);background:var(--ink);color:var(--white);min-height:min(740px,calc(100svh - 76px))}
+.hero-copy{padding:44px var(--gut) 52px max(var(--gut),calc((100vw - 1280px)/2 + var(--gut)));display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:15px;font-weight:600;color:var(--gold);margin-bottom:22px;display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:40px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(40px,4vw,62px);line-height:1.02;max-width:15ch;margin-bottom:22px}
+.hero-lede{font-size:17px;line-height:1.6;color:var(--t-on-dark);max-width:62ch;margin-bottom:28px}
+.hero-pull{position:absolute;z-index:2;top:56px;left:48px;right:48px;font-family:var(--serif);font-size:clamp(22px,1.75vw,27px);line-height:1.38;color:var(--white);border-left:3px solid var(--gold);padding-left:22px;max-width:24ch}
+.hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px}
+.hero-next{font-size:15px;color:rgba(255,255,255,.66);max-width:40ch;line-height:1.5}
+.hero-art{background:var(--deep);position:relative;display:flex;align-items:flex-end;justify-content:flex-end;overflow:hidden;padding:56px 56px 0}
+.hero-art::before{content:"?";position:absolute;font-family:var(--serif);font-size:620px;line-height:1;color:rgba(255,255,255,.06);top:-70px;right:-40px;pointer-events:none}
+.arch{position:relative;width:min(360px,80%);aspect-ratio:36/44;border-radius:200px 200px 0 0;overflow:hidden;background:var(--deep)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.caption{position:absolute;left:48px;bottom:32px;max-width:150px;z-index:2;font-size:14px;color:var(--t-on-dark);line-height:1.4}
+.caption strong{display:block;color:var(--white);font-family:var(--serif);font-size:20px;font-weight:500}
+
+/* Facts strip (online · Circle · discovery call) */
+.facts{background:var(--gold);color:var(--ink)}
+.facts ul{font-size:15px!important;list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;padding:18px var(--gut);max-width:1280px;margin:0 auto;font-weight:600;font-size:16px}
+.facts li{display:flex;align-items:center;gap:10px}
+.facts li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink)}
+
+/* ROUTES: diptych */
+.routes{display:grid;grid-template-columns:1fr 1fr}
+.route{padding:var(--pad) var(--gut);color:var(--white);display:flex;flex-direction:column;align-items:flex-start}
+.route:first-child{background:var(--teal);padding-left:max(var(--gut),calc((100vw - 1280px)/2 + var(--gut)))}
+.route:last-child{background:var(--deep);padding-right:max(var(--gut),calc((100vw - 1280px)/2 + var(--gut)))}
+.route .who{font-size:15px;font-weight:600;color:var(--sand);margin-bottom:12px}
+.route h2{font-size:clamp(32px,3.2vw,46px);line-height:1.08;margin-bottom:20px;max-width:16ch}
+.route p{color:var(--t-on-dark);max-width:48ch;margin-bottom:32px}
+.route .btn{margin-top:auto}
+
+/* WORK: the three questions */
+.work{background:var(--sand);padding:var(--pad) 0}
+.work-grid{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.work h2{font-size:clamp(34px,3.4vw,50px);line-height:1.08;margin-bottom:24px}
+.work p{color:var(--t-dim);margin-bottom:18px;max-width:52ch}
+.work .sticky{position:sticky;top:110px}
+.qs{list-style:none;counter-reset:q}
+.qs li{counter-increment:q;display:grid;grid-template-columns:64px 1fr;gap:12px;padding:30px 0;border-top:1px solid #cdbfa9;font-family:var(--serif);font-size:clamp(30px,3.3vw,50px);line-height:1.1;color:#8f8676;transition:color .35s var(--ease-out)}
+.qs li:last-child{border-bottom:1px solid #cdbfa9}
+.qs li::before{content:"0" counter(q);font-family:var(--sans);font-size:15px;font-weight:700;color:var(--teal);padding-top:12px}
+.qs li.on,.no-js .qs li{color:var(--ink)}
+.qs-note{font-size:16px;color:var(--t-dim);margin-top:22px}
+.tlink{font-weight:600;color:var(--teal);text-decoration-thickness:2px;text-underline-offset:5px}
+.tlink:hover{color:var(--deep)}
+
+/* MEET VICTOR: magazine contents */
+.victor{background:var(--ink);color:var(--white);padding:var(--pad) 0}
+.victor-grid{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:end}
+.victor .label{font-size:15px;font-weight:600;color:var(--gold);margin-bottom:16px}
+.victor h2{font-size:clamp(36px,3.8vw,56px);line-height:1.05;margin-bottom:26px;max-width:18ch}
+.victor p{color:var(--t-on-dark);max-width:56ch;margin-bottom:18px}
+.ep-head{font-size:15px;font-weight:600;color:rgba(255,255,255,.6);margin-bottom:8px}
+.eps{list-style:none;border-top:1px solid rgba(255,255,255,.18)}
+.eps a{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.18);text-decoration:none;transition:color .2s var(--ease-out)}
+.eps .show{font-family:var(--serif);font-size:26px;line-height:1.2}
+.eps .meta{grid-column:1;font-size:15px;color:rgba(255,255,255,.62)}
+.eps .go{grid-row:1/3;grid-column:2;align-self:center;font-size:14px;font-weight:600;color:var(--gold);white-space:nowrap}
+.eps a:hover .show{color:var(--gold)}
+.victor .btn{margin-top:30px}
+
+/* APPROACH */
+.approach{background:var(--teal);color:var(--white);padding:var(--pad) 0}
+.approach-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.approach .big{font-family:var(--serif);font-size:clamp(32px,3.4vw,50px);line-height:1.12}
+.approach .big span{color:var(--gold)}
+.approach p{color:var(--t-on-dark);margin-bottom:26px;max-width:52ch}
+
+/* STEPS */
+.steps{background:var(--ink);color:var(--white);padding:var(--pad) 0}
+.steps-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.steps h2{font-size:clamp(34px,3.6vw,52px);line-height:1.05}
+.track{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);position:relative}
+.track::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:rgba(255,255,255,.16)}
+.track li{position:relative;padding-right:40px}
+.track .n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:2px solid var(--gold);color:var(--gold);font-family:var(--serif);font-size:24px;margin-bottom:24px;position:relative}
+.track li:first-child .n{background:var(--gold);color:var(--ink)}
+.track h3{font-size:26px;margin-bottom:10px}
+.track p{color:var(--t-on-dark);font-size:17px;max-width:34ch}
+
+/* QUICK ANSWERS */
+.answers{background:var(--sand);padding:var(--pad) 0}
+.answers-grid{display:grid;grid-template-columns:5fr 7fr;gap:72px}
+.answers h2{font-size:clamp(34px,3.4vw,50px);line-height:1.06;margin-bottom:20px}
+.answers details{border-top:1px solid #cdbfa9}
+.answers details:last-of-type{border-bottom:1px solid #cdbfa9}
+.answers summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-family:var(--serif);font-size:26px;line-height:1.25}
+.answers summary::-webkit-details-marker{display:none}
+.answers summary::after{content:"+";font-family:var(--sans);font-weight:400;font-size:30px;line-height:1;color:var(--teal);transition:transform .25s var(--ease-out)}
+.answers details[open] summary::after{transform:rotate(45deg)}
+.answers details p{padding:0 0 24px;color:var(--t-dim);max-width:56ch}
+
+/* FINAL */
+.final{background:var(--deep);color:var(--white);padding:88px 0}
+.final-grid{display:grid;grid-template-columns:7fr 5fr;gap:72px;align-items:center}
+.final h2{font-size:clamp(38px,4.4vw,64px);line-height:1.04;max-width:16ch}
+.final p{color:var(--t-on-dark);margin-bottom:24px}
+.final .scope{font-size:15px;color:rgba(255,255,255,.62);margin-top:22px;margin-bottom:0}
+
+/* FOOTER */
+.ftr{background:var(--ink);color:rgba(255,255,255,.66);padding:56px 0 40px;font-size:15px}
+.ftr-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.12)}
+.ftr .logo{font-size:26px}
+.ftr nav{display:flex;flex-wrap:wrap;gap:10px 28px}
+.ftr a{text-decoration:none}
+.ftr a:hover{color:var(--white)}
+.ftr-bot{padding-top:24px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14px;line-height:1.6}
+.ftr-bot p{max-width:70ch}
+
+/* Mobile apply bar */
+.mbar{display:none}
+
+/* Reveal (set by JS only) */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:1180px){
+  .nav,.hdr .hdr-apply{display:none}
+  .menu-btn{display:block}
+  .hdr .btn-mob{margin-left:auto}
+  .hdr-row{padding:0 var(--gut);gap:14px}
+  .hdr .btn-mob{display:inline-flex}
+  .mnav{position:fixed;inset:76px 0 auto 0;background:var(--ink);border-bottom:1px solid rgba(255,255,255,.12);padding:12px var(--gut) 28px}
+  .mnav.open{display:block}
+  .mnav a{display:block;color:var(--white);text-decoration:none;font-size:20px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+@media (min-width:1181px){.hdr .btn-mob{display:none}}
+@media (max-width:1000px){
+  :root{--pad:64px}
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding:56px var(--gut) 48px}
+  .hero-art{padding:0 var(--gut);min-height:0;flex-direction:column;align-items:stretch}
+  .hero-pull{position:static;max-width:30ch;margin:40px 0 32px}
+  .arch{align-self:center}
+  .caption{display:none}
+  .work-grid,.victor-grid,.approach-grid,.answers-grid,.final-grid{grid-template-columns:1fr;gap:40px}
+  .work .sticky{position:static}
+}
+@media (max-width:760px){
+  :root{--pad:56px}
+  body{font-size:17px}
+  .routes{grid-template-columns:1fr}
+  .route:first-child,.route:last-child{padding-left:var(--gut);padding-right:var(--gut)}
+  .track{grid-template-columns:1fr;gap:28px}
+  .track::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .track li{display:grid;grid-template-columns:56px 1fr;gap:0 20px;padding:0}
+  .track .n{grid-row:1/3;margin:0}
+  .facts ul{flex-direction:column;gap:8px}
+  .hero-act .btn,.final .btn{width:100%;justify-content:center}
+  .answers summary{font-size:22px}
+  .eps .show{font-size:22px}
+  .qs li{grid-template-columns:44px 1fr;padding:22px 0}
+  .hero-art::before{font-size:420px}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--ink);border-top:1px solid rgba(255,255,255,.14);gap:12px;align-items:center;transition:transform .3s var(--ease-out)}
+  .mbar .btn{flex:1;justify-content:center;min-height:50px}
+  .mbar.hide{transform:translateY(110%)}
+  .ftr{padding-bottom:110px}
+  .hdr .btn-mob{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="hdr-row">
+    <a class="logo" href="/">Liberation <b>Coach</b></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/coaching">Coaching</a>
+      <a href="/method">Method</a>
+      <a href="/for-founders">For Founders</a>
+      <a href="/for-athletes">For Athletes</a>
+      <a href="/about">About</a>
+    </nav>
+    <a class="btn btn-gold hdr-apply" href="/apply">Apply</a>
+    <a class="btn btn-gold btn-mob" href="/apply">Apply</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile">
+    <a href="/coaching">Coaching</a><a href="/method">Method</a><a href="/for-founders">For Founders</a><a href="/for-athletes">For Athletes</a><a href="/about">About</a><a href="/apply">Apply</a>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- 1. Opening -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Work with Victor Pierantoni</p>
+      <h1 id="h1">1:1 performance coaching for founders and athletes</h1>
+      <p class="hero-lede">Performance coaching at Liberation Coach is individual work with Victor Pierantoni on how you respond to a challenge and what you choose to do next. Founders, business owners and athletes aged 18 and older can bring a specific situation, examine the assumptions around it and consider a practical next step.</p>
+      <div class="hero-act" id="hero-cta">
+        <a class="btn btn-gold" href="/apply">Apply for 1:1 coaching <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <p class="hero-next">Next step: a discovery Zoom call with Victor, with no obligation to proceed with coaching.</p>
+      </div>
+    </div>
+    <div class="hero-art">
+      <p class="hero-pull">Bring a decision you keep revisiting, a conversation you are putting off or a moment of pressure you want to handle differently.</p>
+      <div class="arch"><img src="victor.jpg" width="400" height="400" alt="Victor Pierantoni, coach at Liberation Coach" fetchpriority="high"></div>
+      <p class="caption" aria-hidden="true"><strong>Victor<br>Pierantoni</strong></p>
+    </div>
+  </section>
+  <div class="facts" aria-label="How coaching works">
+    <ul>
+      <li>Online sessions with Victor</li>
+      <li>Circle access for coaching members</li>
+      <li>Apply, then a discovery Zoom call</li>
+      <li>No obligation to proceed with coaching</li>
+    </ul>
+  </div>
+
+  <!-- 2. Routes -->
+  <section class="routes" aria-label="Who the coaching is for">
+    <div class="route rv">
+      <p class="who">Founders and business owners</p>
+      <h2>For founders and business owners</h2>
+      <p>Leading a business can put you between a decision and the people who need an answer. You might be postponing feedback to a colleague or deciding which responsibilities to hand over. Start with a situation in your business and the response you want to change.</p>
+      <a class="btn btn-white" href="/for-founders">Explore founder coaching <span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="route rv">
+      <p class="who">Athletes aged 18 and older</p>
+      <h2>For adult athletes</h2>
+      <p>You may trust a skill in practice and begin to doubt it in competition. Pressure can pull your concentration toward the last mistake or what might happen next. Start with a moment when your focus or confidence changed and what you noticed.</p>
+      <a class="btn btn-gold" href="/for-athletes">Explore coaching for athletes <span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </section>
+
+  <!-- 3. What the work is for -->
+  <section class="work" aria-labelledby="work-h">
+    <div class="wrap work-grid">
+      <div class="sticky">
+        <h2 id="work-h">Turn a broad concern into something you can work on.</h2>
+        <p>You might call it a mental block: you keep second-guessing a decision or putting off a conversation. Start with that specific situation.</p>
+        <p>In performance coaching, you and Victor work together on those questions. Personal growth can mean a change you choose in your own life, such as asking a question you have avoided, checking an assumption or taking an action you chose. You can then review what you did and what you learned.</p>
+        <a class="tlink" href="/method">See what a session can involve</a>
+      </div>
+      <div>
+        <ol class="qs" aria-label="Questions to start with">
+          <li>What happened?</li>
+          <li>What are you assuming it means?</li>
+          <li>What do you need to find out before deciding?</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Meet Victor -->
+  <section class="victor" aria-labelledby="victor-h">
+    <div class="wrap victor-grid">
+      <div class="rv">
+        <p class="label">Meet Victor</p>
+        <h2 id="victor-h">A coach with a background in martial arts and philosophy</h2>
+        <p>Victor Pierantoni is the coach behind Liberation Coach. His background includes martial arts and the Zen and Stoic ideas he has discussed through Zen Stoic. His teaching considers attention, emotional experience and the choices people make in everyday life.</p>
+        <a class="btn btn-white" href="/about">Read Victor's background <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="rv">
+        <p class="ep-head">Hear Victor discuss these ideas</p>
+        <ul class="eps">
+          <li><a href="http://supermamas.com/episodeblog/ep235-learning-to-stay-sane-and-zen-stoic-while-in-quarantine-with-life-coach-victor-pierantoni-of-zen-stoic-mastery" target="_blank" rel="noopener"><span class="show">Super Mamas</span><span class="meta">Episode 235 &middot; 2020</span><span class="go">Listen <span aria-hidden="true">&nearr;</span><span class="sr"> (opens in a new tab)</span></span></a></li>
+          <li><a href="https://podcasts.apple.com/ie/podcast/victor-pierantoni-the-zen-stoic-on-the-similarities/id1531794099?i=1000620849756" target="_blank" rel="noopener"><span class="show">Acta Non Verba</span><span class="meta">Episode 156 &middot; 2023</span><span class="go">Listen <span aria-hidden="true">&nearr;</span></span></a></li>
+        </ul>
+        <p style="font-size:15px;color:rgba(255,255,255,.6);margin-top:16px">These conversations give background to his ideas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Emotional side -->
+  <section class="approach" aria-labelledby="approach-h">
+    <div class="wrap approach-grid">
+      <h2 id="approach-h" class="big rv">Reflection and <span>emotional awareness</span></h2>
+      <div class="rv">
+        <p>Victor's emotional-awareness teaching includes noticing bodily sensations associated with a feeling. His reflective questions examine the situation and your interpretation of it. The Method page explains these parts of his work in plain language.</p>
+        <a class="btn btn-ink" href="/method">Understand Victor's approach <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. How to begin -->
+  <section class="steps" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="steps-head">
+        <h2 id="steps-h">A conversation is the next step.</h2>
+        <a class="btn btn-white" href="/coaching">Explore 1:1 coaching <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+      <ol class="track">
+        <li class="rv"><span class="n" aria-hidden="true">1</span><h3>Apply</h3><p>Describe what you would like to work on.</p></li>
+        <li class="rv"><span class="n" aria-hidden="true">2</span><h3>Meet Victor on Zoom</h3><p>The next step is a discovery call with Victor to explore fit. There is no obligation to proceed with coaching.</p></li>
+        <li class="rv"><span class="n" aria-hidden="true">3</span><h3>Decide whether to work together</h3><p>If you choose to begin coaching, sessions take place online and coaching members receive Circle access.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 8. Quick answers -->
+  <section class="answers" aria-labelledby="qa-h">
+    <div class="wrap answers-grid">
+      <div>
+        <h2 id="qa-h">Quick answers before applying</h2>
+        <a class="tlink" href="/faq">Read common questions</a>
+      </div>
+      <div>
+        <details open><summary>Are sessions online?</summary><p>Yes. Coaching sessions take place online.</p></details>
+        <details><summary>Is Circle access included?</summary><p>Yes. All coaching members receive Circle access.</p></details>
+        <details><summary>What happens after I apply?</summary><p>The next step is a discovery Zoom call with Victor. There is no obligation to proceed with coaching.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Final invitation -->
+  <section class="final" aria-labelledby="final-h">
+    <div class="wrap final-grid">
+      <h2 id="final-h">Bring the situation you want to approach differently.</h2>
+      <div>
+        <p>Explore <a href="/about">Victor's background</a> and <a href="/method">how he approaches coaching</a>, then describe what you would like to work on.</p>
+        <a class="btn btn-gold" href="/apply">Apply for 1:1 coaching <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <p class="scope">Your next step is a discovery Zoom call with Victor, with no obligation to proceed with coaching. Coaching is educational and does not replace medical, psychological, legal or financial advice.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div><a class="logo" href="/">Liberation <b>Coach</b></a><p style="margin-top:8px">Online 1:1 coaching with Victor Pierantoni. <a href="mailto:victor@zenstoic.com" style="text-decoration:underline">victor@zenstoic.com</a></p></div>
+      <nav aria-label="Footer">
+        <a href="/faq">FAQ</a><a href="/contact">Contact</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-service">Terms of Service</a><a href="/coaching-disclaimer">Coaching Disclaimer</a><a href="/accessibility">Accessibility</a>
+      </nav>
+    </div>
+    <div class="ftr-bot">
+      <p>Liberation Coach's services are educational and do not replace medical, psychological, legal or financial advice. Specific outcomes are not guaranteed. Results vary.</p>
+      <p>&copy; 2026 Liberation Coach Inc.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn btn-gold" href="/apply">Apply for 1:1 coaching</a></div>
+
+<script>
+(function(){
+  var b=document.body;b.classList.remove('no-js');b.classList.add('js');
+  var mb=document.querySelector('.menu-btn'),mn=document.getElementById('mnav');
+  mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.qs li').forEach(function(e){e.classList.add('on')});return;}
+  var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(e){rio.observe(e)});
+  var qio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on');})},{rootMargin:'0px 0px -35% 0px'});
+  document.querySelectorAll('.qs li').forEach(function(e){qio.observe(e)});
+  var bar=document.getElementById('mbar'),cta=document.getElementById('hero-cta'),fin=document.querySelector('.final');
+  var vis={};var bio=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target===cta?'c':'f']=e.isIntersecting});bar.classList.toggle('hide',!!(vis.c||vis.f));});
+  bio.observe(cta);bio.observe(fin);
+})();
+</script>
+</body>
+</html>
