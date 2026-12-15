@@ -56,21 +56,22 @@ h2{font-size:clamp(32px,3.2vw,48px)}
 .btn-white:hover{background:var(--teal-l)}
 .btn-sm{min-height:44px;padding:0 20px;font-size:15px}
 
-/* Hero card, header sits inside it */
-.top{padding:16px var(--gut) 0}
-.hero{position:relative;max-width:1760px;margin:0 auto;background:var(--hero);border-radius:var(--r);overflow:hidden;color:var(--white);min-height:640px;isolation:isolate}
-.hdr{position:absolute;z-index:20;top:16px;left:var(--gut);right:var(--gut);max-width:1760px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:22px 40px}
-.hero{padding-top:92px}
-.logo{font-weight:700;font-size:22px;letter-spacing:-.01em;color:var(--white);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+/* White header bar above the teal hero card */
+.top{padding:0 var(--gut)}
+.hero{position:relative;max-width:1760px;margin:0 auto;background:var(--hero);border-radius:var(--r);overflow:hidden;color:var(--white);min-height:640px;isolation:isolate;padding-top:36px}
+.hdr{position:relative;z-index:20;max-width:calc(1760px + 2*var(--gut));margin:0 auto;display:flex;align-items:center;gap:24px;padding:18px calc(var(--gut) + 24px);background:var(--white)}
+.logo{font-weight:700;font-size:22px;letter-spacing:-.01em;color:var(--ink);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+.ftr .logo{color:var(--white)}
 .logo i{width:12px;height:12px;border-radius:50%;background:var(--gold);font-style:normal}
-.nav{display:flex;justify-content:space-evenly;flex:1;max-width:640px;margin:0 auto}
-.nav a{color:var(--on-dark);text-decoration:none;font-size:15px;font-weight:500;padding:8px 4px;transition:color .2s var(--ease-out)}
-.nav a:hover{color:var(--white)}
-.menu-btn{display:none;margin-left:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:var(--white);width:46px;height:46px;border-radius:50%;cursor:pointer}
+.nav{display:flex;justify-content:space-evenly;flex:1;max-width:680px;margin:0 auto}
+.nav a{color:var(--ink);text-decoration:none;font-size:16px;font-weight:500;padding:8px 4px;transition:color .2s var(--ease-out)}
+.nav a:hover{color:var(--teal)}
+.btn-hdr{min-height:56px;padding:0 10px 0 30px;font-size:17px}
+.btn-hdr .ch{width:40px;height:40px}
+.menu-btn{display:none;margin-left:auto;background:var(--teal);border:0;color:var(--white);width:48px;height:48px;border-radius:50%;cursor:pointer}
 .menu-btn span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto}
 .mnav{display:none}
 .hero-in{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;padding:20px 40px 40px 56px}
-.pill{display:inline-block;font-size:14px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);margin-bottom:22px}
 .hero h1{font-size:clamp(40px,4vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1.02;max-width:17ch;margin-bottom:22px}
 .hero-pull{font-size:clamp(19px,1.35vw,22px);line-height:1.45;font-weight:500;max-width:34ch;margin-bottom:14px}
 .hero-lede{font-size:16px;line-height:1.6;color:var(--on-dark);max-width:52ch;margin-bottom:28px}
@@ -79,13 +80,14 @@ h2{font-size:clamp(32px,3.2vw,48px)}
 .heard ul{list-style:none;display:flex;gap:28px;margin-top:10px;text-transform:none;letter-spacing:0;font-size:17px;font-weight:600;color:var(--white)}
 .heard a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);transition:border-color .2s var(--ease-out)}
 .heard a:hover{border-color:var(--gold)}
-.portrait{position:absolute;z-index:1;right:4%;bottom:0;width:min(44%,600px);aspect-ratio:1;
+.art{position:absolute;z-index:1;top:0;bottom:0;right:40px;width:calc(45% - 40px)}
+.portrait{position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:min(100%,600px);aspect-ratio:1;
   -webkit-mask-image:radial-gradient(closest-side at 50% 52%,#000 68%,transparent 100%);mask-image:radial-gradient(closest-side at 50% 52%,#000 68%,transparent 100%)}
 .portrait img{width:100%;height:100%;object-fit:cover}
 .chip{position:absolute;z-index:4;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:15px;font-weight:600;line-height:1.3;max-width:240px}
 .chip i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:700}
-.chip-1{right:4%;top:150px}
-.chip-2{right:calc(4% + 330px);bottom:64px}
+.chip-1{right:0;top:120px}
+.chip-2{left:0;bottom:64px}
 
 /* Meet Victor */
 .sec{padding:var(--pad) 0}
@@ -104,22 +106,23 @@ h2{font-size:clamp(32px,3.2vw,48px)}
 /* Routes: photo panel + dark panel */
 .split{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);border-radius:var(--r);overflow:hidden;background:var(--deep);color:var(--white)}
 .split-photo{position:relative;min-height:100%;background:#0e6a64}
-.split-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.split-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 55%}
 .split-body{padding:56px 56px 52px}
 .split-body h2{margin-bottom:12px}
 .split-body .intro{color:var(--on-dark);max-width:48ch;margin-bottom:36px;font-size:17px}
-.routes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-top:1px solid rgba(255,255,255,.18)}
-.route{padding:30px 28px 6px 0;min-width:0}
-.route .btn{white-space:normal;text-align:left;line-height:1.2}
-.route+.route{padding-left:28px;padding-right:0;border-left:1px solid rgba(255,255,255,.18)}
+.routes{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid rgba(255,255,255,.18)}
+.route{padding:28px 0 30px;min-width:0}
+.route+.route{border-top:1px solid rgba(255,255,255,.18);padding-bottom:0}
 .route .who{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--gold);margin-bottom:12px}
 .route h3{font-size:24px;margin-bottom:12px}
-.route p{font-size:16px;color:var(--on-dark);margin-bottom:24px}
+.route p{font-size:16px;color:var(--on-dark);margin-bottom:22px;max-width:56ch}
 
 /* What the work is for: cards */
 .work-head{text-align:center;max-width:760px;margin:0 auto 44px}
 .work-head p{color:var(--dim);margin-top:16px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1040px;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0 auto}
+.work-note{max-width:68ch;margin:32px auto 0;text-align:center;color:var(--dim)}
+.center{text-align:center;margin-top:32px}
 .card{background:var(--teal-l);border:1px solid var(--teal-line);border-radius:var(--rc);padding:30px 32px;text-align:center;transition:transform .25s var(--ease-out)}
 .card:hover{transform:translateY(-3px)}
 .card .ic{width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--white);display:grid;place-items:center;margin:0 auto 16px;font-weight:700;font-size:15px}
@@ -134,7 +137,7 @@ h2{font-size:clamp(32px,3.2vw,48px)}
 .band p{color:var(--on-dark);margin-bottom:28px}
 
 /* Steps */
-.steps-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.steps-head{margin-bottom:40px}
 .track{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .track li{border:1px solid var(--teal-line);border-radius:var(--rc);padding:30px}
 .track .n{width:52px;height:52px;border-radius:50%;background:var(--teal);color:var(--white);display:grid;place-items:center;font-weight:700;font-size:20px;margin-bottom:22px}
@@ -179,19 +182,21 @@ h2{font-size:clamp(32px,3.2vw,48px)}
 @media (max-width:1180px){
   .nav{display:none}
   .menu-btn{display:block;margin-left:0}
-  .hdr .btn-sm{margin-left:auto}
-  .mnav{position:absolute;z-index:6;left:16px;right:16px;top:84px;background:var(--deep);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:10px 22px}
+  .hdr .btn-hdr{margin-left:auto}
+  .mnav{position:absolute;z-index:6;left:var(--gut);right:var(--gut);top:calc(100% - 4px);background:var(--white);border:1px solid var(--teal-line);border-radius:20px;padding:10px 22px;box-shadow:0 16px 40px rgba(15,31,29,.18)}
   .mnav.open{display:block}
-  .mnav a{display:block;color:var(--white);text-decoration:none;font-size:19px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .mnav a{display:block;color:var(--ink);text-decoration:none;font-size:19px;padding:14px 0;border-bottom:1px solid var(--teal-line)}
   .mnav a:last-child{border-bottom:0}
 }
 @media (max-width:1000px){
   :root{--pad:60px}
   .hero{min-height:0}
   .hero-in{grid-template-columns:1fr;padding:20px 32px 0}
-  .portrait{position:relative;right:auto;width:min(100%,460px);margin:8px auto 0}
+  .art{position:relative;top:auto;bottom:auto;right:auto;width:auto;height:min(100vw,500px);margin-top:8px}
+  .portrait{width:min(100%,460px)}
   .chip-1{right:24px;top:auto;bottom:150px}
-  .chip-2{right:auto;left:24px;bottom:40px}
+  .chip-2{left:24px;bottom:40px}
+  .cards{grid-template-columns:1fr}
   .meet-grid,.answers-grid,.band-grid{grid-template-columns:1fr}
   .split{grid-template-columns:1fr}
   .split-photo{height:380px}
@@ -200,12 +205,12 @@ h2{font-size:clamp(32px,3.2vw,48px)}
 @media (max-width:760px){
   :root{--pad:52px;--r:22px}
   body{font-size:17px}
-  .hdr{padding:16px 18px}
-  .hdr .btn-sm{display:none}
-  .menu-btn{margin-left:auto}
+  .hdr{padding:14px var(--gut);gap:12px}
+  .hdr .logo{font-size:19px}
+  .hdr .btn-hdr{min-height:48px;padding:0 20px;font-size:16px}
+  .hdr .btn-hdr .ch{display:none}
   .hero-in{padding:8px 20px 0}
-  .hero{padding-top:80px}
-  .pill{margin-bottom:16px;font-size:13px}
+  .hero{padding-top:28px}
   .hero h1{font-size:34px;margin-bottom:16px}
   .hero-pull{font-size:18px;margin-bottom:10px}
   .hero-lede{font-size:15px;line-height:1.55;margin-bottom:22px}
@@ -214,9 +219,6 @@ h2{font-size:clamp(32px,3.2vw,48px)}
   .chip{font-size:14px;padding:11px 14px;max-width:210px}
   .chip-1{right:12px;bottom:120px}
   .chip-2{left:12px;bottom:24px}
-  .routes{grid-template-columns:1fr}
-  .route{padding:26px 0 6px}
-  .route+.route{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.18)}
   .split-photo{height:320px}
   .split-body{padding:34px 22px}
   .cards{grid-template-columns:1fr}
@@ -239,7 +241,7 @@ h2{font-size:clamp(32px,3.2vw,48px)}
 <body class="no-js">
 <a class="skip" href="#main">Skip to content</a>
 
-  <header class="hdr dark">
+  <header class="hdr">
     <a class="logo" href="/"><i aria-hidden="true"></i>Liberation Coach</a>
     <nav class="nav" aria-label="Main">
       <a href="/coaching">Coaching</a>
@@ -248,7 +250,7 @@ h2{font-size:clamp(32px,3.2vw,48px)}
       <a href="/for-athletes">For Athletes</a>
       <a href="/about">About</a>
     </nav>
-    <a class="btn btn-gold btn-sm" href="/apply">Apply</a>
+    <a class="btn btn-gold btn-hdr" href="/apply">Apply <span class="ch" aria-hidden="true">&rarr;</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav class="mnav" id="mnav" aria-label="Mobile">
       <a href="/coaching">Coaching</a><a href="/method">Method</a><a href="/for-founders">For Founders</a><a href="/for-athletes">For Athletes</a><a href="/about">About</a><a href="/apply">Apply</a>
@@ -261,7 +263,6 @@ h2{font-size:clamp(32px,3.2vw,48px)}
   <!-- 1. Opening -->
   <section class="hero-in" aria-labelledby="h1">
     <div>
-      <p class="pill">Work with Victor Pierantoni</p>
       <h1 id="h1">1:1 performance coaching for founders and athletes</h1>
       <p class="hero-pull">Bring a decision you keep revisiting, a conversation you are putting off or a moment of pressure you want to handle differently.</p>
       <p class="hero-lede">Performance coaching at Liberation Coach is individual work with Victor Pierantoni on how you respond to a challenge and what you choose to do next. Founders, business owners and athletes aged 18 and older can bring a specific situation, examine the assumptions around it and consider a practical next step.</p>
@@ -277,9 +278,11 @@ h2{font-size:clamp(32px,3.2vw,48px)}
       </div>
     </div>
   </section>
-  <div class="portrait"><img src="victor.jpg" width="400" height="400" alt="Victor Pierantoni, coach at Liberation Coach" fetchpriority="high"></div>
-  <p class="chip chip-1"><i aria-hidden="true">1</i>Online sessions with Victor</p>
-  <p class="chip chip-2"><i aria-hidden="true">2</i>Circle access for coaching members</p>
+  <div class="art">
+    <div class="portrait"><img src="victor.jpg" width="400" height="400" alt="Victor Pierantoni, coach at Liberation Coach" fetchpriority="high"></div>
+    <p class="chip chip-1"><i aria-hidden="true">1</i>Online sessions with Victor</p>
+    <p class="chip chip-2"><i aria-hidden="true">2</i>Circle access for coaching members</p>
+  </div>
 </div>
 </div>
 
@@ -306,7 +309,7 @@ h2{font-size:clamp(32px,3.2vw,48px)}
   <!-- 2. Routes -->
   <section class="wrap" aria-label="Who the coaching is for">
     <div class="split dark rv">
-      <div class="split-photo"><img src="victor.jpg" width="400" height="400" alt="" loading="lazy"></div>
+      <div class="split-photo"><img src="pexels-mart-production-7679882.jpg" width="1200" height="1800" alt="" loading="lazy"></div>
       <div class="split-body">
         <p class="label">Who the coaching is for</p>
         <h2>Founders, business owners and athletes aged 18 and older</h2>
@@ -333,7 +336,6 @@ h2{font-size:clamp(32px,3.2vw,48px)}
   <section class="sec" aria-labelledby="work-h">
     <div class="wrap">
       <div class="work-head rv">
-        <p class="label">What the work is for</p>
         <h2 id="work-h">Turn a broad concern into something you can work on.</h2>
         <p>You might call it a mental block: you keep second-guessing a decision or putting off a conversation. Start with that specific situation.</p>
       </div>
@@ -341,9 +343,9 @@ h2{font-size:clamp(32px,3.2vw,48px)}
         <li class="card rv"><span class="ic" aria-hidden="true">01</span><h3>What happened?</h3></li>
         <li class="card rv"><span class="ic" aria-hidden="true">02</span><h3>What are you assuming it means?</h3></li>
         <li class="card rv"><span class="ic" aria-hidden="true">03</span><h3>What do you need to find out before deciding?</h3></li>
-        <li class="card rv" aria-hidden="false" style="background:var(--white);text-align:left"><p>In performance coaching, you and Victor work together on those questions. Personal growth can mean a change you choose in your own life, such as asking a question you have avoided, checking an assumption or taking an action you chose. You can then review what you did and what you learned.</p></li>
       </ol>
-      <p style="text-align:center;margin-top:32px"><a class="btn btn-teal" href="/method">See what a session can involve <span class="ch" aria-hidden="true">&rarr;</span></a></p>
+      <p class="work-note rv">In performance coaching, you and Victor work together on those questions. Personal growth can mean a change you choose in your own life, such as asking a question you have avoided, checking an assumption or taking an action you chose. You can then review what you did and what you learned.</p>
+      <p class="center"><a class="btn btn-teal" href="/method">See what a session can involve <span class="ch" aria-hidden="true">&rarr;</span></a></p>
     </div>
   </section>
 
@@ -362,14 +364,14 @@ h2{font-size:clamp(32px,3.2vw,48px)}
   <section class="sec" aria-labelledby="steps-h">
     <div class="wrap">
       <div class="steps-head">
-        <div><p class="label">How to begin</p><h2 id="steps-h">A conversation is the next step.</h2></div>
-        <a class="btn btn-teal" href="/coaching">Explore 1:1 coaching <span class="ch" aria-hidden="true">&rarr;</span></a>
+        <p class="label">How to begin</p><h2 id="steps-h">A conversation is the next step.</h2>
       </div>
       <ol class="track">
         <li class="rv"><span class="n" aria-hidden="true">1</span><h3>Apply</h3><p>Describe what you would like to work on.</p></li>
         <li class="rv"><span class="n" aria-hidden="true">2</span><h3>Meet Victor on Zoom</h3><p>The next step is a discovery call with Victor to explore fit. There is no obligation to proceed with coaching.</p></li>
         <li class="rv"><span class="n" aria-hidden="true">3</span><h3>Decide whether to work together</h3><p>If you choose to begin coaching, sessions take place online and coaching members receive Circle access.</p></li>
       </ol>
+      <p class="center"><a class="btn btn-teal" href="/coaching">Explore 1:1 coaching <span class="ch" aria-hidden="true">&rarr;</span></a></p>
     </div>
   </section>
 
